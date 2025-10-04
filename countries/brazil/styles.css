@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Nunito Sans", sans-serif;
+}
+
+/* Body default (light mode) */
+body {
+  background-color: #fafafa;
+  color: #111517;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.container {
+  margin-left: 80px;
+  margin-right: 80px;
+}
+
+/* Header top bar */
+.change-theme {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 80px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.country {
+  font-weight: 800;
+  font-size: 24px;
+  margin-left: 80px;
+}
+
+.theme {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 16px;
+  gap: 8px;
+}
+
+.moon-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.checkbox {
+  display: none;
+}
+
+/* Back button */
+.back-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.04);
+  width: 136px;
+  height: 40px;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 20px;
+  margin: 0 0 40px 0;
+  padding: 0 20px;
+  border-radius: 4px;
+  background-color: white;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.flag-img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Main info section */
+.germany-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 80px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.germany-header img {
+  max-width: 400px;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Lists */
+.informations {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin: 23px 0 69px 0;
+}
+
+.germanys-list {
+  list-style: none;
+  font-size: 16px;
+  line-height: 32px;
+}
+
+/* Border country buttons */
+.borders {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.borders button {
+  background-color: white;
+  border: none;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  padding: 6px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.content {
+  padding: 80px;
+  background-color: #fafafa;
+  color: #111517;
+  min-height: 100vh;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.checkbox:checked ~ .content {
+  background-color: #202c37;
+  color: #ffffff;
+}
+
+.checkbox:checked ~ .content .back-line {
+  background-color: #2b3945;
+  color: #fff;
+}
+
+.checkbox:checked ~ .content .germany-header {
+  color: #fff;
+}
+
+.checkbox:checked ~ .content .germanys-list li {
+  color: #fff;
+}
+
+.checkbox:checked ~ .content .borders button {
+  background-color: #2b3945;
+  color: #fff;
+}
+
+.checkbox:checked ~ .change-theme {
+  background-color: #2b3945;
+  color: #fff;
+}
+
+.checkbox:checked ~ .change-theme .theme {
+  color: #fff;
+}
+
+.checkbox:checked ~ .change-theme .country {
+  color: #fff;
+}

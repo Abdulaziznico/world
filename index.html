@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Country</title>
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz@6..12&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Theme switcher -->
+      <div class="change-theme">
+        <h1 class="country">Where in the world?</h1>
+        <label for="thema" class="theme">
+          <img
+            width="20"
+            height="20"
+            src="./styles/images/oymomo.png"
+            alt="Moon Icon"
+            class="moon-icon"
+          />
+          Dark Mode
+        </label>
+        <input type="checkbox" id="thema" class="checkbox" />
+      </div>
+
+      <!-- Header: search + filter -->
+      <header class="header">
+        <div class="search-box">
+          <img
+            src="./styles/images/search-icon.svg"
+            alt="Search"
+            class="search-icon"
+          />
+          <input
+            type="text"
+            class="search-input"
+            placeholder="Search for a country..."
+          />
+        </div>
+        <select class="header-menu">
+          <option value="Filter by Region">Filter by Region</option>
+          <option value="Africa">Africa</option>
+          <option value="America">America</option>
+          <option value="Asia">Asia</option>
+          <option value="Europe">Europe</option>
+          <option value="Oceania">Oceania</option>
+        </select>
+      </header>
+
+      <!-- Flags grid -->
+      <div class="flags">
+        <!-- Germany -->
+        <div class="country-card">
+          <a href="./countries/germany/index.html" target="_blank">
+            <img
+              src="./styles/images/germany.png"
+              alt="Germany flag"
+              class="flag"
+            />
+          </a>
+          <h2>Germany</h2>
+          <p><strong>Population:</strong> 81,770,900</p>
+          <p><strong>Region:</strong> Europe</p>
+          <p><strong>Capital:</strong> Berlin</p>
+        </div>
+
+        <!-- United States -->
+        <div class="country-card">
+          <a href="./countries/usa/usa/index.html" target="_blank">
+            <img src="./styles/images/USA.png" alt="USA Flag" class="flag" />
+          </a>
+          <h2>United States of America</h2>
+          <p><strong>Population:</strong> 323,947,000</p>
+          <p><strong>Region:</strong> Americas</p>
+          <p><strong>Capital:</strong> Washington, D.C.</p>
+        </div>
+
+        <!-- Brazil -->
+        <div class="country-card">
+          <a href="https://example.com/brazil" target="_blank">
+            <img
+              src="./styles/images/brazil.png"
+              alt="Brazil Flag"
+              class="flag"
+            />
+          </a>
+          <h2>Brazil</h2>
+          <p><strong>Population:</strong> 206,135,893</p>
+          <p><strong>Region:</strong> Americas</p>
+          <p><strong>Capital:</strong> Brasília</p>
+        </div>
+
+        <!-- Iceland -->
+        <div class="country-card">
+          <a href="https://example.com/iceland" target="_blank">
+            <img
+              src="./styles/images/iceland.png"
+              alt="Iceland Flag"
+              class="flag"
+            />
+          </a>
+          <h2>Iceland</h2>
+          <p><strong>Population:</strong> 334,300</p>
+          <p><strong>Region:</strong> Europe</p>
+          <p><strong>Capital:</strong> Reykjavik</p>
+        </div>
+
+        <!-- Afghanistan -->
+        <div class="country-card">
+          <a href="https://example.com/afghanistan" target="_blank">
+            <img
+              src="./styles/images/aghanistan.png"
+              alt="Afghanistan Flag"
+              class="flag"
+            />
+          </a>
+          <h2>Afghanistan</h2>
+          <p><strong>Population:</strong> 27,657,145</p>
+          <p><strong>Region:</strong> Asia</p>
+          <p><strong>Capital:</strong> Kabul</p>
+        </div>
+
+        <!-- Åland Islands -->
+        <div class="country-card">
+          <a href="https://example.com/aland-islands" target="_blank">
+            <img
+              src="./styles/images/aland-island.png"
+              alt="Åland Islands flag"
+              class="flag"
+            />
+          </a>
+          <h2>Åland Islands</h2>
+          <p><strong>Population:</strong> 28,875</p>
+          <p><strong>Region:</strong> Europe</p>
+          <p><strong>Capital:</strong> Mariehamn</p>
+        </div>
+
+        <!-- Albania -->
+        <div class="country-card">
+          <a href="https://example.com/albania" target="_blank">
+            <img
+              src="./styles/images/albania.png"
+              alt="Albania flag"
+              class="flag"
+            />
+          </a>
+          <h2>Albania</h2>
+          <p><strong>Population:</strong> 2,886,026</p>
+          <p><strong>Region:</strong> Europe</p>
+          <p><strong>Capital:</strong> Tirana</p>
+        </div>
+
+        <!-- Algeria -->
+        <div class="country-card">
+          <a href="https://example.com/algeria" target="_blank">
+            <img
+              src="./styles/images/algeria.png"
+              alt="Algeria flag"
+              class="flag"
+            />
+          </a>
+          <h2>Algeria</h2>
+          <p><strong>Population:</strong> 40,400,000</p>
+          <p><strong>Region:</strong> Africa</p>
+          <p><strong>Capital:</strong> Algiers</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

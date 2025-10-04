@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>USA Info</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz@6..12&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="container">
+    <input type="checkbox" id="thema" class="checkbox" />
+
+    <!-- Theme switcher -->
+    <label for="thema" class="change-theme">
+      <h1 class="country">Where in the world?</h1>
+      <div class="theme">
+        <img
+          width="20"
+          height="20"
+          src="./images/oymomo.png"
+          alt="Moon Icon"
+          class="moon-icon"
+        />
+        Dark Mode
+      </div>
+    </label>
+
+    <div class="content">
+      <!-- Back button -->
+      <div class="back-line">
+        <img src="images/shape.svg" alt="back" />Back
+      </div>
+
+      <!-- Country info section -->
+      <header class="germany-header">
+        <img src="images/USA.png" alt="USA FLAG" class="flag-img" />
+
+        <div>
+          <h2>USA</h2>
+
+          <!-- Lists container -->
+          <div class="informations">
+            <!-- Main list -->
+            <ul class="germanys-list">
+              <li><b>Native Name: </b> United States of America</li>
+              <li><b>Population: </b> ~331,000,000</li>
+              <li><b>Region: </b> Americas</li>
+              <li><b>Sub Region: </b> Northern America</li>
+              <li><b>Capital: </b> Washington, D.C.</li>
+            </ul>
+
+            <!-- Secondary list -->
+            <ul class="germanys-list">
+              <li><b>Top Level Domain: </b> .us</li>
+              <li><b>Currencies: </b> US Dollar</li>
+              <li><b>Languages: </b> English</li>
+            </ul>
+          </div>
+
+          <!-- Border countries -->
+          <p><b>Border Countries: </b></p>
+          <div class="borders">
+            <button>Canada</button>
+            <button>Mexico</button>
+          </div>
+        </div>
+      </header>
+    </div>
+  </div>
+</body>
+</html>
